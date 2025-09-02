@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: FishDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FishDatabase
+  zone1Fish:
+  - fishName: Sardine
+    fishNameGreek: "\u03A3\u03B1\u03C1\u03B4\u03AD\u03BB\u03B1"
+    fishSprite: {fileID: 21300000, guid: 790eae12145fbc94d887e58b52b5ea76, type: 3}
+    fishID: 1
+    zoneLevel: 1
+    rarity: 0
+    weight: 0.1
+    sellPrice: 5
+    expValue: 2
+    strength: 10
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 2
+    lineDamage: 1
+  - fishName: Mackerel
+    fishNameGreek: "\u03A3\u03BA\u03BF\u03C5\u03BC\u03C0\u03C1\u03AF"
+    fishSprite: {fileID: 21300000, guid: d74a6241de9670c45a8b518aea717f45, type: 3}
+    fishID: 2
+    zoneLevel: 1
+    rarity: 0
+    weight: 0.3
+    sellPrice: 8
+    expValue: 4
+    strength: 10
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 2
+    lineDamage: 1
+  - fishName: Bogue
+    fishNameGreek: "\u0393\u03CC\u03C0\u03B1"
+    fishSprite: {fileID: 21300000, guid: 60eb262084ec39f4283991fb30f77200, type: 3}
+    fishID: 3
+    zoneLevel: 1
+    rarity: 0
+    weight: 0.2
+    sellPrice: 6
+    expValue: 3
+    strength: 10
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 2
+    lineDamage: 1
+  - fishName: Anchovy
+    fishNameGreek: "\u0391\u03BD\u03C4\u03B6\u03BF\u03CD\u03B3\u03B9\u03B1"
+    fishSprite: {fileID: 21300000, guid: bd3901a1e1aed554ea66a9a83e4d19ac, type: 3}
+    fishID: 4
+    zoneLevel: 1
+    rarity: 0
+    weight: 0.05
+    sellPrice: 4
+    expValue: 2
+    strength: 10
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 2
+    lineDamage: 1
+  - fishName: Mullet
+    fishNameGreek: "\u039A\u03AD\u03C6\u03B1\u03BB\u03BF\u03C2"
+    fishSprite: {fileID: 21300000, guid: f93a0043bcdae8441b88dd059a7cdb67, type: 3}
+    fishID: 5
+    zoneLevel: 1
+    rarity: 1
+    weight: 0.5
+    sellPrice: 15
+    expValue: 7
+    strength: 20
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 3
+    lineDamage: 2
+  - fishName: Sea Bass
+    fishNameGreek: "\u039B\u03B1\u03B2\u03C1\u03AC\u03BA\u03B9"
+    fishSprite: {fileID: 0}
+    fishID: 6
+    zoneLevel: 1
+    rarity: 1
+    weight: 2
+    sellPrice: 40
+    expValue: 20
+    strength: 20
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 3
+    lineDamage: 2
+  - fishName: Perch
+    fishNameGreek: "\u03A0\u03AD\u03C1\u03BA\u03B1"
+    fishSprite: {fileID: 0}
+    fishID: 7
+    zoneLevel: 1
+    rarity: 1
+    weight: 0.8
+    sellPrice: 25
+    expValue: 12
+    strength: 20
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 3
+    lineDamage: 2
+  - fishName: Smelt
+    fishNameGreek: "\u0391\u03B8\u03B5\u03C1\u03AF\u03BD\u03B1"
+    fishSprite: {fileID: 0}
+    fishID: 8
+    zoneLevel: 1
+    rarity: 2
+    weight: 0.15
+    sellPrice: 50
+    expValue: 25
+    strength: 35
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 5
+    lineDamage: 4
+  - fishName: Red Mullet
+    fishNameGreek: "\u039C\u03C0\u03B1\u03C1\u03BC\u03C0\u03BF\u03CD\u03BD\u03B9"
+    fishSprite: {fileID: 0}
+    fishID: 9
+    zoneLevel: 1
+    rarity: 2
+    weight: 0.3
+    sellPrice: 75
+    expValue: 37
+    strength: 35
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 5
+    lineDamage: 4
+  - fishName: Sea Bream
+    fishNameGreek: "\u03A4\u03C3\u03B9\u03C0\u03BF\u03CD\u03C1\u03B1"
+    fishSprite: {fileID: 0}
+    fishID: 10
+    zoneLevel: 1
+    rarity: 2
+    weight: 1
+    sellPrice: 100
+    expValue: 50
+    strength: 35
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 5
+    lineDamage: 4
+  - fishName: Small Tuna
+    fishNameGreek: "\u039C\u03B9\u03BA\u03C1\u03CC\u03C2 \u03A4\u03CC\u03BD\u03BF\u03C2"
+    fishSprite: {fileID: 0}
+    fishID: 11
+    zoneLevel: 1
+    rarity: 3
+    weight: 5
+    sellPrice: 200
+    expValue: 100
+    strength: 45
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 6
+    lineDamage: 5
+  - fishName: Swordfish Baby
+    fishNameGreek: "\u039C\u03C9\u03C1\u03CC \u039E\u03B9\u03C6\u03AF\u03B1\u03C2"
+    fishSprite: {fileID: 0}
+    fishID: 12
+    zoneLevel: 1
+    rarity: 3
+    weight: 3
+    sellPrice: 250
+    expValue: 125
+    strength: 45
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 6
+    lineDamage: 5
+  - fishName: Golden Bass
+    fishNameGreek: "\u03A7\u03C1\u03C5\u03C3\u03CC \u039B\u03B1\u03B2\u03C1\u03AC\u03BA\u03B9"
+    fishSprite: {fileID: 0}
+    fishID: 13
+    zoneLevel: 1
+    rarity: 4
+    weight: 3
+    sellPrice: 500
+    expValue: 250
+    strength: 50
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 8
+    lineDamage: 7
+  - fishName: Crystal Fish
+    fishNameGreek: "\u039A\u03C1\u03C5\u03C3\u03C4\u03AC\u03BB\u03BB\u03B9\u03BD\u03BF
+      \u03A8\u03AC\u03C1\u03B9"
+    fishSprite: {fileID: 0}
+    fishID: 14
+    zoneLevel: 1
+    rarity: 4
+    weight: 2
+    sellPrice: 750
+    expValue: 375
+    strength: 50
+    hasMaterial: 0
+    materialType: 0
+    materialAmount: 1
+    materialChance: 0.3
+    catchDifficulty: 1
+    staminaDrainRate: 8
+    lineDamage: 7
+  zone2Fish: []
+  zone3Fish: []
+  zone4Fish: []
+  zone5Fish: []
+  zone6Fish: []
